@@ -39,10 +39,7 @@ const DEFAULT_APP_CONFIG: AppConfigModel = {
     isAgeRangeShow: true,
     isMediaInterestsShow: true,
     isDownloadGoalShow: true,
-    isPreferredSearchShow: true,
-    isDefaultQualityShow: true,
     isStreamingFavouritesShow: true,
-    isFavouriteWebsitesShow: true,
     // Bottom Navigation Tabs Visibility (Home is always shown)
     isSearchTabShow: true,
     isDownloadTabShow: true,

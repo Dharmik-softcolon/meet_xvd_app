@@ -35,10 +35,7 @@ export interface AdConfigModel {
     isAgeRangeShow?: boolean;
     isMediaInterestsShow?: boolean;
     isDownloadGoalShow?: boolean;
-    isPreferredSearchShow?: boolean;
-    isDefaultQualityShow?: boolean;
     isStreamingFavouritesShow?: boolean;
-    isFavouriteWebsitesShow?: boolean;
 
     // Bottom Navigation Tabs Visibility (Home is always shown)
     isSearchTabShow?: boolean;

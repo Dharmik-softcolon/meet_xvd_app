@@ -33,15 +33,12 @@ import WatchCategoryStep from './steps/WatchCategoryStep';
 import InterestsStep from './steps/InterestsStep';
 import LauncherStep from './steps/LauncherStep';
 
-// 8 customizable onboarding steps
+// 5 customizable onboarding steps
 import ProfileNameStep from './steps/ProfileNameStep';
 import AgeRangeStep from './steps/AgeRangeStep';
 import MediaInterestsStep from './steps/MediaInterestsStep';
 import DownloadGoalStep from './steps/DownloadGoalStep';
-import PreferredSearchStep from './steps/PreferredSearchStep';
-import DefaultQualityStep from './steps/DefaultQualityStep';
 import StreamingFavouritesStep from './steps/StreamingFavouritesStep';
-import FavouriteWebsitesStep from './steps/FavouriteWebsitesStep';
 
 import StepBannerAd from '../../components/StepBannerAd';
 import type { StackNavigationProp } from '@react-navigation/stack';
@@ -79,14 +76,8 @@ const AdOnboardingScreen = ({ navigation, route }: Props) => {
   const isAgeRangeShow = isStepEnabled(adConfig.isAgeRangeShow, true);
   const isMediaInterestsShow = isStepEnabled(adConfig.isMediaInterestsShow, true);
   const isDownloadGoalShow = isStepEnabled(adConfig.isDownloadGoalShow, true);
-  const isPreferredSearchShow = isStepEnabled(adConfig.isPreferredSearchShow, true);
-  const isDefaultQualityShow = isStepEnabled(adConfig.isDefaultQualityShow, true);
   const isStreamingFavouritesShow = isStepEnabled(
     adConfig.isStreamingFavouritesShow,
-    true,
-  );
-  const isFavouriteWebsitesShow = isStepEnabled(
-    adConfig.isFavouriteWebsitesShow,
     true,
   );
 
@@ -117,10 +108,7 @@ const AdOnboardingScreen = ({ navigation, route }: Props) => {
     | 'ageRange'
     | 'mediaInterests'
     | 'downloadGoal'
-    | 'preferredSearch'
-    | 'defaultQuality'
-    | 'streamingFavourites'
-    | 'favouriteWebsites';
+    | 'streamingFavourites';
 
   const steps: StepId[] = useMemo(() => {
     const list: StepId[] = [];
@@ -135,10 +123,7 @@ const AdOnboardingScreen = ({ navigation, route }: Props) => {
     if (isAgeRangeShow) list.push('ageRange');
     if (isMediaInterestsShow) list.push('mediaInterests');
     if (isDownloadGoalShow) list.push('downloadGoal');
-    if (isPreferredSearchShow) list.push('preferredSearch');
-    if (isDefaultQualityShow) list.push('defaultQuality');
     if (isStreamingFavouritesShow) list.push('streamingFavourites');
-    if (isFavouriteWebsitesShow) list.push('favouriteWebsites');
     return list;
   }, [
     isLauncherShow,
@@ -152,10 +137,7 @@ const AdOnboardingScreen = ({ navigation, route }: Props) => {
     isAgeRangeShow,
     isMediaInterestsShow,
     isDownloadGoalShow,
-    isPreferredSearchShow,
-    isDefaultQualityShow,
     isStreamingFavouritesShow,
-    isFavouriteWebsitesShow,
   ]);
 
   const initialStep = useMemo(() => {
@@ -182,7 +164,7 @@ const AdOnboardingScreen = ({ navigation, route }: Props) => {
   const [selectedCategories, setSelectedCategories] = useState<string[]>([]);
   const [selectedInterests, setSelectedInterests] = useState<string[]>([]);
 
-  // 8 steps state
+  // 5 steps state
   const [profileName, setProfileName] = useState('Guest');
   const [selectedAgeRange, setSelectedAgeRange] = useState('18-24');
   const [selectedMediaInterests, setSelectedMediaInterests] = useState<string[]>([
@@ -190,13 +172,8 @@ const AdOnboardingScreen = ({ navigation, route }: Props) => {
     'Short Videos & Reels',
   ]);
   const [selectedDownloadGoal, setSelectedDownloadGoal] = useState('Watch Offline');
-  const [selectedPreferredSearch, setSelectedPreferredSearch] = useState('Brave');
-  const [selectedDefaultQuality, setSelectedDefaultQuality] = useState('Auto Best');
   const [selectedStreamingFavourites, setSelectedStreamingFavourites] = useState<string[]>([
     'Netflix',
-  ]);
-  const [selectedFavouriteWebsites, setSelectedFavouriteWebsites] = useState<string[]>([
-    'Video Hub',
   ]);
 
   const TOTAL_STEPS = steps.length;
@@ -335,10 +312,7 @@ const AdOnboardingScreen = ({ navigation, route }: Props) => {
         AsyncStorage.setItem('@xvd_age_range', selectedAgeRange),
         AsyncStorage.setItem('@xvd_media_interests', JSON.stringify(selectedMediaInterests)),
         AsyncStorage.setItem('@xvd_download_goal', selectedDownloadGoal),
-        AsyncStorage.setItem('@xvd_preferred_search', selectedPreferredSearch),
-        AsyncStorage.setItem('@xvd_default_quality', selectedDefaultQuality),
         AsyncStorage.setItem('@xvd_streaming_favourites', JSON.stringify(selectedStreamingFavourites)),
-        AsyncStorage.setItem('@xvd_favourite_websites', JSON.stringify(selectedFavouriteWebsites)),
       ]);
     } catch (e) {
       // safe fallback
@@ -355,10 +329,7 @@ const AdOnboardingScreen = ({ navigation, route }: Props) => {
     selectedAgeRange,
     selectedMediaInterests,
     selectedDownloadGoal,
-    selectedPreferredSearch,
-    selectedDefaultQuality,
     selectedStreamingFavourites,
-    selectedFavouriteWebsites,
     navigation,
   ]);
 
@@ -457,18 +428,6 @@ const AdOnboardingScreen = ({ navigation, route }: Props) => {
     });
   }, []);
 
-  const handleToggleWebsite = useCallback((id: string) => {
-    setSelectedFavouriteWebsites(prev => {
-      if (prev.includes(id)) {
-        return prev.filter(x => x !== id);
-      }
-      if (prev.length >= 3) {
-        return prev;
-      }
-      return [...prev, id];
-    });
-  }, []);
-
   const canContinue = (() => {
     switch (currentStepId) {
       case 'country':
@@ -493,14 +452,8 @@ const AdOnboardingScreen = ({ navigation, route }: Props) => {
         return selectedMediaInterests.length > 0;
       case 'downloadGoal':
         return !!selectedDownloadGoal;
-      case 'preferredSearch':
-        return !!selectedPreferredSearch;
-      case 'defaultQuality':
-        return !!selectedDefaultQuality;
       case 'streamingFavourites':
         return selectedStreamingFavourites.length > 0;
-      case 'favouriteWebsites':
-        return selectedFavouriteWebsites.length > 0;
       default:
         return true;
     }
@@ -565,32 +518,11 @@ const AdOnboardingScreen = ({ navigation, route }: Props) => {
             onSelect={setSelectedDownloadGoal}
           />
         );
-      case 'preferredSearch':
-        return (
-          <PreferredSearchStep
-            selectedSearch={selectedPreferredSearch}
-            onSelect={setSelectedPreferredSearch}
-          />
-        );
-      case 'defaultQuality':
-        return (
-          <DefaultQualityStep
-            selectedQuality={selectedDefaultQuality}
-            onSelect={setSelectedDefaultQuality}
-          />
-        );
       case 'streamingFavourites':
         return (
           <StreamingFavouritesStep
             selectedStreaming={selectedStreamingFavourites}
             onToggle={handleToggleStreaming}
-          />
-        );
-      case 'favouriteWebsites':
-        return (
-          <FavouriteWebsitesStep
-            selectedWebsites={selectedFavouriteWebsites}
-            onToggle={handleToggleWebsite}
           />
         );
     }
@@ -616,8 +548,6 @@ const AdOnboardingScreen = ({ navigation, route }: Props) => {
         return selectedMediaInterests.length === 0 ? 'Please pick at least 1 category' : null;
       case 'streamingFavourites':
         return selectedStreamingFavourites.length === 0 ? 'Please pick at least 1 service' : null;
-      case 'favouriteWebsites':
-        return selectedFavouriteWebsites.length === 0 ? 'Please pick at least 1 website' : null;
       default:
         return null;
     }

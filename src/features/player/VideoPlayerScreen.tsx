@@ -62,7 +62,7 @@ const VideoPlayerScreen = () => {
         {loading && (
           <ActivityIndicator
             size="large"
-            color="#2196F3"
+            color="#38BDF8"
             style={styles.loader}
           />
         )}

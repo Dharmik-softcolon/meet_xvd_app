@@ -626,9 +626,9 @@ const AdOnboardingScreen = ({ navigation, route }: Props) => {
               <Svg width="100%" height="100%" preserveAspectRatio="none">
                 <Defs>
                   <LinearGradient id="btnGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-                    <Stop offset="0%" stopColor="#FF2B54" />
-                    <Stop offset="50%" stopColor="#DF1E68" />
-                    <Stop offset="100%" stopColor="#9B28EB" />
+                    <Stop offset="0%" stopColor="#0284C7" />
+                    <Stop offset="50%" stopColor="#0EA5E9" />
+                    <Stop offset="100%" stopColor="#06B6D4" />
                   </LinearGradient>
                 </Defs>
                 <Rect width="100%" height="100%" rx={18} ry={18} fill="url(#btnGrad)" />
@@ -665,13 +665,13 @@ const styles = StyleSheet.create({
   },
   progressTrack: {
     width: '100%',
-    height: 3,
+    height: 4,
     borderRadius: 2,
     overflow: 'hidden',
   },
   progressFill: {
     height: '100%',
-    backgroundColor: '#EF4444',
+    backgroundColor: '#0284C7',
     borderRadius: 2,
   },
   contentContainer: {
@@ -692,7 +692,7 @@ const styles = StyleSheet.create({
     ...Platform.select({
       android: { elevation: 6 },
       ios: {
-        shadowColor: '#FF2B54',
+        shadowColor: '#0284C7',
         shadowOffset: { width: 0, height: 4 },
         shadowOpacity: 0.35,
         shadowRadius: 10,

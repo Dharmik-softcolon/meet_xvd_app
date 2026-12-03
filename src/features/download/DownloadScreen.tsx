@@ -77,7 +77,12 @@ const DownloadScreen = () => {
         </TouchableOpacity>
 
         {/* Instructions */}
-        <View style={styles.instructions}>
+        <View
+          style={[
+            styles.instructions,
+            { backgroundColor: theme.surface, borderColor: theme.border },
+          ]}
+        >
           <Text style={[styles.instructionsTitle, { color: theme.text }]}>
             How to download?
           </Text>
@@ -114,7 +119,7 @@ const styles = StyleSheet.create({
   },
   input: {
     minHeight: 120,
-    borderRadius: 8,
+    borderRadius: 16,
     padding: spacing.md,
     fontSize: 15,
     textAlignVertical: 'top',
@@ -123,9 +128,14 @@ const styles = StyleSheet.create({
   },
   downloadBtn: {
     paddingVertical: spacing.md + 2,
-    borderRadius: 8,
+    borderRadius: 14,
     alignItems: 'center',
     marginBottom: spacing.xl,
+    elevation: 3,
+    shadowColor: '#0284C7',
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.25,
+    shadowRadius: 8,
   },
   downloadBtnText: {
     color: '#FFF',
@@ -135,6 +145,10 @@ const styles = StyleSheet.create({
   },
   instructions: {
     gap: spacing.sm,
+    padding: spacing.md,
+    borderRadius: 16,
+    borderWidth: 1,
+    marginBottom: spacing.lg,
   },
   instructionsTitle: {
     fontSize: 16,

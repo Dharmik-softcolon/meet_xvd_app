@@ -250,8 +250,8 @@ const AdBanner = ({ screen = 'home', mx, my, size }: AdBannerProps) => {
         style={[
           styles.stepOuter,
           {
-            backgroundColor: isDarkMode ? '#161622' : '#FFFFFF',
-            borderColor: isDarkMode ? '#27273A' : '#E2E8F0',
+            backgroundColor: isDarkMode ? '#131C31' : '#FFFFFF',
+            borderColor: isDarkMode ? '#1E293B' : '#E2E8F0',
           },
           mx !== undefined && { marginHorizontal: mx },
           my !== undefined && { marginVertical: my },
@@ -341,7 +341,7 @@ const AdBanner = ({ screen = 'home', mx, my, size }: AdBannerProps) => {
           </View>
 
           <View style={styles.adaptiveIconWrap}>
-            <Icon name="cloud-download" size={20} color="#FF9500" />
+            <Icon name="cloud-download" size={20} color="#0284C7" />
           </View>
 
           <View style={styles.adaptiveTextWrap}>
@@ -369,8 +369,8 @@ const AdBanner = ({ screen = 'home', mx, my, size }: AdBannerProps) => {
       style={[
         styles.mediumRectangleWrapper,
         {
-          backgroundColor: isDarkMode ? '#1E1E26' : '#F7F7FA',
-          borderColor: isDarkMode ? '#2D2D3D' : '#E0E0EA',
+          backgroundColor: isDarkMode ? '#131C31' : '#FFFFFF',
+          borderColor: isDarkMode ? '#1E293B' : '#E2E8F0',
         },
         mx !== undefined && { marginHorizontal: mx },
         my !== undefined && { marginVertical: my },
@@ -399,7 +399,7 @@ const AdBanner = ({ screen = 'home', mx, my, size }: AdBannerProps) => {
           /* Attractive Card Body */
           <View style={styles.cardBody}>
             <View style={styles.iconCircle}>
-              <Icon name="lightning-bolt" size={34} color="#FFD700" />
+              <Icon name="lightning-bolt" size={34} color="#0EA5E9" />
             </View>
 
             <Text style={[styles.bannerTitle, { color: theme.text }]} numberOfLines={1}>
@@ -482,12 +482,12 @@ const styles = StyleSheet.create({
     width: 90,
     height: 90,
     borderRadius: 45,
-    backgroundColor: 'rgba(255, 149, 0, 0.15)',
+    backgroundColor: 'rgba(2, 132, 199, 0.14)',
     justifyContent: 'center',
     alignItems: 'center',
     marginBottom: 14,
     borderWidth: 1,
-    borderColor: 'rgba(255, 149, 0, 0.25)',
+    borderColor: 'rgba(2, 132, 199, 0.25)',
   },
   bannerTitle: {
     fontSize: 18,
@@ -523,12 +523,12 @@ const styles = StyleSheet.create({
     marginVertical: 8,
   },
   ctaButton: {
-    backgroundColor: '#FF9500',
+    backgroundColor: '#0284C7',
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'center',
     paddingVertical: 13,
-    borderRadius: 12,
+    borderRadius: 14,
     marginTop: 8,
     elevation: 2,
   },
@@ -561,7 +561,7 @@ const styles = StyleSheet.create({
     width: 32,
     height: 32,
     borderRadius: 16,
-    backgroundColor: 'rgba(255, 149, 0, 0.15)',
+    backgroundColor: 'rgba(2, 132, 199, 0.14)',
     justifyContent: 'center',
     alignItems: 'center',
     marginRight: 8,
@@ -579,12 +579,12 @@ const styles = StyleSheet.create({
     marginTop: 1,
   },
   adaptiveCtaBtn: {
-    backgroundColor: '#FF9500',
+    backgroundColor: '#0284C7',
     flexDirection: 'row',
     alignItems: 'center',
     paddingHorizontal: 10,
     paddingVertical: 6,
-    borderRadius: 6,
+    borderRadius: 8,
   },
   adaptiveCtaText: {
     color: '#FFF',
@@ -658,13 +658,13 @@ const styles = StyleSheet.create({
     width: 84,
     height: 84,
     borderRadius: 16,
-    backgroundColor: 'rgba(255, 149, 0, 0.15)',
+    backgroundColor: 'rgba(2, 132, 199, 0.14)',
     justifyContent: 'center',
     alignItems: 'center',
     overflow: 'hidden',
     marginRight: 14,
     borderWidth: 1,
-    borderColor: 'rgba(255, 149, 0, 0.25)',
+    borderColor: 'rgba(2, 132, 199, 0.25)',
   },
   stepImage: {
     width: 84,
@@ -701,12 +701,12 @@ const styles = StyleSheet.create({
     fontWeight: '500',
   },
   stepCtaBtn: {
-    backgroundColor: '#FF9500',
+    backgroundColor: '#0284C7',
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'center',
     paddingVertical: 11,
-    borderRadius: 10,
+    borderRadius: 12,
     elevation: 2,
   },
   stepCtaText: {

@@ -88,21 +88,21 @@ const StreamingFavouritesStep = ({ selectedStreaming, onToggle }: Props) => {
                 styles.card,
                 {
                   borderColor: isSelected
-                    ? '#EF4444'
+                    ? '#0284C7'
                     : isDarkMode
-                    ? '#232332'
+                    ? '#1E293B'
                     : '#E2E8F0',
                   backgroundColor: isSelected
                     ? isDarkMode
-                      ? 'rgba(239, 68, 68, 0.12)'
-                      : 'rgba(239, 68, 68, 0.08)'
+                      ? 'rgba(56, 189, 248, 0.14)'
+                      : 'rgba(2, 132, 199, 0.08)'
                     : isDarkMode
-                    ? '#161622'
+                    ? '#131C31'
                     : '#FFFFFF',
                   ...Platform.select({
                     android: { elevation: isSelected ? 4 : isDarkMode ? 0 : 2 },
                     ios: {
-                      shadowColor: isSelected ? '#EF4444' : '#000000',
+                      shadowColor: isSelected ? '#0284C7' : '#000000',
                       shadowOffset: { width: 0, height: 2 },
                       shadowOpacity: isSelected ? 0.35 : isDarkMode ? 0 : 0.08,
                       shadowRadius: isSelected ? 10 : 4,
@@ -164,7 +164,7 @@ const styles = StyleSheet.create({
   counterText: {
     fontSize: 14,
     fontWeight: '700',
-    color: '#EF4444',
+    color: '#0284C7',
     marginBottom: 20,
   },
   grid: {
@@ -192,7 +192,7 @@ const styles = StyleSheet.create({
     width: 14,
     height: 14,
     borderRadius: 7,
-    backgroundColor: '#EF4444',
+    backgroundColor: '#0284C7',
   },
   dotOutline: {
     width: 16,

@@ -30,12 +30,12 @@ const ProfileNameStep = ({ profileName, onChangeName }: Props) => {
         style={[
           styles.inputContainer,
           {
-            backgroundColor: isDarkMode ? '#161622' : '#FFFFFF',
-            borderColor: '#EF4444',
+            backgroundColor: isDarkMode ? '#131C31' : '#FFFFFF',
+            borderColor: isDarkMode ? '#38BDF8' : '#0284C7',
             ...Platform.select({
               android: { elevation: isDarkMode ? 3 : 2 },
               ios: {
-                shadowColor: '#EF4444',
+                shadowColor: '#0284C7',
                 shadowOffset: { width: 0, height: 2 },
                 shadowOpacity: isDarkMode ? 0.3 : 0.15,
                 shadowRadius: 8,
@@ -51,7 +51,7 @@ const ProfileNameStep = ({ profileName, onChangeName }: Props) => {
           placeholderTextColor={theme.textSecondary}
           autoCorrect={false}
           autoCapitalize="words"
-          selectionColor="#EF4444"
+          selectionColor="#0284C7"
         />
       </View>
 
@@ -61,16 +61,16 @@ const ProfileNameStep = ({ profileName, onChangeName }: Props) => {
           styles.card,
           {
             backgroundColor: isDarkMode
-              ? 'rgba(239, 68, 68, 0.08)'
-              : 'rgba(239, 68, 68, 0.05)',
+              ? 'rgba(56, 189, 248, 0.08)'
+              : 'rgba(2, 132, 199, 0.05)',
             borderColor: isDarkMode
-              ? 'rgba(239, 68, 68, 0.25)'
-              : 'rgba(239, 68, 68, 0.2)',
+              ? 'rgba(56, 189, 248, 0.25)'
+              : 'rgba(2, 132, 199, 0.2)',
           },
         ]}>
         <View style={styles.cardHeader}>
           <View style={styles.iconCircle}>
-            <Icon name="badge-account-outline" size={20} color="#FF3B56" />
+            <Icon name="badge-account-outline" size={20} color="#0EA5E9" />
           </View>
           <View style={styles.badgePill}>
             <Text style={styles.badgeText}>ABOUT THIS STEP</Text>
@@ -87,7 +87,7 @@ const ProfileNameStep = ({ profileName, onChangeName }: Props) => {
         <View style={styles.bulletList}>
           <View style={styles.bulletItem}>
             <View style={styles.bulletIconCircle}>
-              <Icon name="lock-outline" size={14} color="#FF4D67" />
+              <Icon name="lock-outline" size={14} color="#0EA5E9" />
             </View>
             <Text style={[styles.bulletText, { color: theme.text }]}>
               Your name is stored locally for personalization.
@@ -96,7 +96,7 @@ const ProfileNameStep = ({ profileName, onChangeName }: Props) => {
 
           <View style={styles.bulletItem}>
             <View style={styles.bulletIconCircle}>
-              <Icon name="pencil-outline" size={14} color="#FF4D67" />
+              <Icon name="pencil-outline" size={14} color="#0EA5E9" />
             </View>
             <Text style={[styles.bulletText, { color: theme.text }]}>
               You can change it later from settings anytime.
@@ -105,7 +105,7 @@ const ProfileNameStep = ({ profileName, onChangeName }: Props) => {
 
           <View style={styles.bulletItem}>
             <View style={styles.bulletIconCircle}>
-              <Icon name="flash-outline" size={14} color="#FF4D67" />
+              <Icon name="flash-outline" size={14} color="#0EA5E9" />
             </View>
             <Text style={[styles.bulletText, { color: theme.text }]}>
               A clear name makes your downloads feel like yours.
@@ -167,7 +167,7 @@ const styles = StyleSheet.create({
     width: 36,
     height: 36,
     borderRadius: 10,
-    backgroundColor: 'rgba(239, 68, 68, 0.18)',
+    backgroundColor: 'rgba(2, 132, 199, 0.16)',
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -175,12 +175,12 @@ const styles = StyleSheet.create({
     paddingHorizontal: 10,
     paddingVertical: 4,
     borderRadius: 8,
-    backgroundColor: 'rgba(239, 68, 68, 0.18)',
+    backgroundColor: 'rgba(2, 132, 199, 0.16)',
   },
   badgeText: {
     fontSize: 11,
     fontWeight: '800',
-    color: '#FF4D67',
+    color: '#0EA5E9',
     letterSpacing: 0.6,
   },
   cardTitle: {
@@ -205,7 +205,7 @@ const styles = StyleSheet.create({
     width: 24,
     height: 24,
     borderRadius: 12,
-    backgroundColor: 'rgba(239, 68, 68, 0.15)',
+    backgroundColor: 'rgba(2, 132, 199, 0.15)',
     alignItems: 'center',
     justifyContent: 'center',
   },

@@ -41,6 +41,11 @@ android {
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1
         versionName "1.0"
+        externalNativeBuild {
+            cmake {
+                arguments "-DCMAKE_OBJECT_PATH_MAX=240"
+            }
+        }
     }
     signingConfigs {
         debug {
@@ -70,6 +75,7 @@ android {
     externalNativeBuild {
         cmake {
             version "3.22.1"
+            buildStagingDirectory file("${System.getProperty('java.io.tmpdir')}/xvd_cxx")
         }
     }
 }

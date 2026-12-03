@@ -231,15 +231,21 @@ const MainTabNavigator = () => {
 
 const styles = StyleSheet.create({
   tabBar: {
-    height: 60,
+    height: 62,
     paddingBottom: Platform.OS === 'ios' ? 20 : 6,
-    paddingTop: 6,
-    borderTopWidth: StyleSheet.hairlineWidth,
-    elevation: 0,
+    paddingTop: 8,
+    borderTopWidth: 1,
+    borderTopLeftRadius: 20,
+    borderTopRightRadius: 20,
+    elevation: 8,
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: -2 },
+    shadowOpacity: 0.06,
+    shadowRadius: 8,
   },
   tabBarLabel: {
-    fontSize: 10,
-    fontWeight: '600',
+    fontSize: 11,
+    fontWeight: '700',
     marginBottom: 2,
   },
 });

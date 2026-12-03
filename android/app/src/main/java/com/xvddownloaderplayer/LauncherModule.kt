@@ -298,8 +298,8 @@ class LauncherModule(reactContext: ReactApplicationContext) :
                 builder.setUrlBarHidingEnabled(true)
 
                 try {
-                    val color = android.graphics.Color.parseColor("#FFD700")
-                    val secondaryColor = android.graphics.Color.parseColor("#FFA500")
+                    val color = android.graphics.Color.parseColor("#0284C7")
+                    val secondaryColor = android.graphics.Color.parseColor("#0F172A")
                     @Suppress("DEPRECATION")
                     builder.setToolbarColor(color)
                     @Suppress("DEPRECATION")

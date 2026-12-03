@@ -60,12 +60,12 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
     padding: spacing.xl,
-    backgroundColor: '#0F172A', // Dark neutral that works for both themes
+    backgroundColor: '#0B1120', // Dark neutral that works for both themes
   },
   iconContainer: {
     padding: 24,
     borderRadius: 40,
-    backgroundColor: 'rgba(239, 68, 68, 0.15)',
+    backgroundColor: 'rgba(225, 29, 72, 0.15)',
     marginBottom: spacing.lg,
   },
   title: {
@@ -81,7 +81,7 @@ const styles = StyleSheet.create({
     marginBottom: spacing.xxl,
   },
   button: {
-    backgroundColor: '#6366F1',
+    backgroundColor: '#0284C7',
     paddingHorizontal: 32,
     paddingVertical: 14,
     borderRadius: 24,

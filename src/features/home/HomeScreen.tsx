@@ -207,17 +207,23 @@ const HomeScreen = () => {
           </Text>
           <View style={styles.headerActions}>
             <TouchableOpacity
-              style={[styles.headerBtn, { backgroundColor: theme.surface }]}
+              style={[
+                styles.headerBtn,
+                { backgroundColor: theme.surface, borderColor: theme.border },
+              ]}
               onPress={() => navigation.navigate('Search')}
               hitSlop={{ top: 10, bottom: 10, left: 10, right: 10 }}
               activeOpacity={0.7}
             >
-              <Text style={[styles.tabCount, { color: theme.text }]}>
+              <Text style={[styles.tabCount, { color: theme.primary }]}>
                 {browserTabs.length}
               </Text>
             </TouchableOpacity>
             <TouchableOpacity
-              style={[styles.headerBtn, { backgroundColor: theme.surface }]}
+              style={[
+                styles.headerBtn,
+                { backgroundColor: theme.surface, borderColor: theme.border },
+              ]}
               onPress={() => navigation.navigate('Settings')}
               hitSlop={{ top: 10, bottom: 10, left: 10, right: 10 }}
               activeOpacity={0.7}
@@ -239,10 +245,15 @@ const HomeScreen = () => {
                 onPress={() => handleShortcut(item)}
                 activeOpacity={0.7}
               >
-                <View style={[styles.shortcutIcon, { backgroundColor: theme.surface }]}>
+                <View
+                  style={[
+                    styles.shortcutIcon,
+                    { backgroundColor: theme.surface, borderColor: theme.border },
+                  ]}
+                >
                   <Icon name={item.icon} size={28} color={item.color || theme.primary} />
                   {item.badge && (
-                    <View style={styles.hotBadge}>
+                    <View style={[styles.hotBadge, { backgroundColor: theme.primary }]}>
                       <Text style={styles.hotBadgeText}>{item.badge}</Text>
                     </View>
                   )}
@@ -318,14 +329,17 @@ const HomeScreen = () => {
             recentDownloads.map(video => (
               <TouchableOpacity
                 key={video.id}
-                style={styles.recentItem}
+                style={[
+                  styles.recentItem,
+                  { backgroundColor: theme.surface, borderColor: theme.border },
+                ]}
                 onPress={() =>
                   navigation.navigate('VideoPlayer', { video })
                 }
               >
                 <View style={styles.recentThumbWrap}>
-                  <View style={[styles.recentThumb, { backgroundColor: theme.surface }]}>
-                    <Icon name="play" size={20} color={theme.textSecondary} />
+                  <View style={[styles.recentThumb, { backgroundColor: theme.inputBg }]}>
+                    <Icon name="play" size={20} color={theme.primary} />
                   </View>
                   <View style={styles.recentDuration}>
                     <Text style={styles.recentDurationText}>{video.duration}</Text>
@@ -369,7 +383,8 @@ const styles = StyleSheet.create({
   headerBtn: {
     width: 40,
     height: 40,
-    borderRadius: 10,
+    borderRadius: 12,
+    borderWidth: 1,
     justifyContent: 'center',
     alignItems: 'center',
   },
@@ -388,18 +403,24 @@ const styles = StyleSheet.create({
     gap: 6,
   },
   shortcutIcon: {
-    width: 56,
-    height: 56,
-    borderRadius: 14,
+    width: 60,
+    height: 60,
+    borderRadius: 18,
+    borderWidth: 1,
     justifyContent: 'center',
     alignItems: 'center',
     position: 'relative',
+    elevation: 2,
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.06,
+    shadowRadius: 6,
   },
   hotBadge: {
     position: 'absolute',
     top: -4,
     right: -8,
-    backgroundColor: '#FF5722',
+    backgroundColor: '#0284C7',
     paddingHorizontal: 5,
     paddingVertical: 1,
     borderRadius: 6,
@@ -428,9 +449,9 @@ const styles = StyleSheet.create({
     marginBottom: spacing.sm,
   },
   exampleCard: {
-    width: 100,
-    height: 140,
-    borderRadius: 8,
+    width: 104,
+    height: 146,
+    borderRadius: 14,
     marginRight: spacing.sm,
     overflow: 'hidden',
     position: 'relative',
@@ -478,15 +499,18 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     gap: spacing.md,
-    paddingVertical: spacing.sm,
+    padding: spacing.sm + 2,
+    borderRadius: 14,
+    borderWidth: 1,
+    marginBottom: spacing.sm,
   },
   recentThumbWrap: {
     position: 'relative',
   },
   recentThumb: {
-    width: 70,
-    height: 50,
-    borderRadius: 6,
+    width: 72,
+    height: 52,
+    borderRadius: 10,
     justifyContent: 'center',
     alignItems: 'center',
   },

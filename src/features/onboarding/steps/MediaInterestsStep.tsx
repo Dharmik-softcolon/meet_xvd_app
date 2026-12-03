@@ -56,21 +56,21 @@ const MediaInterestsStep = ({ selectedInterests, onToggle }: Props) => {
                 styles.chip,
                 {
                   borderColor: isSelected
-                    ? '#EF4444'
+                    ? '#0284C7'
                     : isDarkMode
-                    ? '#27273A'
+                    ? '#1E293B'
                     : '#E2E8F0',
                   backgroundColor: isSelected
                     ? isDarkMode
-                      ? 'rgba(239, 68, 68, 0.14)'
-                      : 'rgba(239, 68, 68, 0.1)'
+                      ? 'rgba(56, 189, 248, 0.14)'
+                      : 'rgba(2, 132, 199, 0.1)'
                     : isDarkMode
-                    ? '#161622'
+                    ? '#131C31'
                     : '#FFFFFF',
                   ...Platform.select({
                     android: { elevation: isSelected ? 3 : isDarkMode ? 0 : 1 },
                     ios: {
-                      shadowColor: isSelected ? '#EF4444' : '#000000',
+                      shadowColor: isSelected ? '#0284C7' : '#000000',
                       shadowOffset: { width: 0, height: 1 },
                       shadowOpacity: isSelected ? 0.3 : isDarkMode ? 0 : 0.06,
                       shadowRadius: isSelected ? 6 : 3,
@@ -86,7 +86,7 @@ const MediaInterestsStep = ({ selectedInterests, onToggle }: Props) => {
                     color: isSelected
                       ? isDarkMode
                         ? '#FFFFFF'
-                        : '#DC2626'
+                        : '#0284C7'
                       : theme.text,
                     fontWeight: isSelected ? '700' : '500',
                   },
@@ -104,16 +104,16 @@ const MediaInterestsStep = ({ selectedInterests, onToggle }: Props) => {
           styles.tipCard,
           {
             backgroundColor: isDarkMode
-              ? 'rgba(239, 68, 68, 0.08)'
-              : 'rgba(239, 68, 68, 0.05)',
+              ? 'rgba(56, 189, 248, 0.08)'
+              : 'rgba(2, 132, 199, 0.05)',
             borderColor: isDarkMode
-              ? 'rgba(239, 68, 68, 0.25)'
-              : 'rgba(239, 68, 68, 0.2)',
+              ? 'rgba(56, 189, 248, 0.25)'
+              : 'rgba(2, 132, 199, 0.2)',
           },
         ]}>
         <View style={styles.tipHeader}>
           <View style={styles.tipIconBox}>
-            <Icon name="shape-outline" size={20} color="#FF4D67" />
+            <Icon name="shape-outline" size={20} color="#0EA5E9" />
           </View>
           <View style={styles.badgePill}>
             <Text style={styles.badgeText}>ABOUT THIS STEP</Text>
@@ -152,7 +152,7 @@ const styles = StyleSheet.create({
   counterText: {
     fontSize: 14,
     fontWeight: '700',
-    color: '#EF4444',
+    color: '#0284C7',
     marginBottom: 16,
   },
   chipsWrap: {
@@ -192,7 +192,7 @@ const styles = StyleSheet.create({
     width: 36,
     height: 36,
     borderRadius: 10,
-    backgroundColor: 'rgba(239, 68, 68, 0.18)',
+    backgroundColor: 'rgba(2, 132, 199, 0.16)',
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -200,12 +200,12 @@ const styles = StyleSheet.create({
     paddingHorizontal: 10,
     paddingVertical: 4,
     borderRadius: 8,
-    backgroundColor: 'rgba(239, 68, 68, 0.18)',
+    backgroundColor: 'rgba(2, 132, 199, 0.16)',
   },
   badgeText: {
     fontSize: 11,
     fontWeight: '800',
-    color: '#FF4D67',
+    color: '#0EA5E9',
     letterSpacing: 0.6,
   },
   tipTitle: {

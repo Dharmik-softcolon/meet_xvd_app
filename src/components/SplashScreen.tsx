@@ -28,6 +28,7 @@ import Svg, {
   RadialGradient,
   Rect,
 } from 'react-native-svg';
+import Icon from 'react-native-vector-icons/MaterialCommunityIcons';
 import { useStore } from '../store/useStore';
 
 const { width, height } = Dimensions.get('window');
@@ -35,36 +36,36 @@ const { width, height } = Dimensions.get('window');
 // Theme configurations
 const THEMES = {
   light: {
-    background: '#F8FAFC',
-    backgroundSecondary: '#EEF2FF',
-    primary: '#6366F1',
-    primaryLight: '#818CF8',
-    primaryDark: '#4F46E5',
-    secondary: '#8B5CF6',
-    accent: '#F59E0B',
+    background: '#F3F6FB',
+    backgroundSecondary: '#E0F2FE',
+    primary: '#0284C7',
+    primaryLight: '#38BDF8',
+    primaryDark: '#0369A1',
+    secondary: '#06B6D4',
+    accent: '#10B981',
     text: '#0F172A',
     textSecondary: '#64748B',
     textMuted: '#94A3B8',
     surface: '#FFFFFF',
     progressBg: '#E2E8F0',
-    gradientStart: '#6366F1',
-    gradientEnd: '#8B5CF6',
+    gradientStart: '#0284C7',
+    gradientEnd: '#06B6D4',
   },
   dark: {
-    background: '#020617',
-    backgroundSecondary: '#0F172A',
-    primary: '#818CF8',
-    primaryLight: '#A5B4FC',
-    primaryDark: '#6366F1',
-    secondary: '#A78BFA',
-    accent: '#FBBF24',
+    background: '#0B1120',
+    backgroundSecondary: '#131C31',
+    primary: '#38BDF8',
+    primaryLight: '#7DD3FC',
+    primaryDark: '#0284C7',
+    secondary: '#22D3EE',
+    accent: '#34D399',
     text: '#F8FAFC',
     textSecondary: '#94A3B8',
     textMuted: '#64748B',
-    surface: '#1E293B',
-    progressBg: '#334155',
-    gradientStart: '#6366F1',
-    gradientEnd: '#8B5CF6',
+    surface: '#131C31',
+    progressBg: '#1E293B',
+    gradientStart: '#0EA5E9',
+    gradientEnd: '#22D3EE',
   },
 };
 
@@ -607,14 +608,14 @@ const SplashScreen: React.FC<SplashScreenProps> = ({ onFinish }) => {
       <Animated.View style={[styles.footer, footerStyle]}>
         {/* Feature Icons */}
         <View style={styles.featureIcons}>
-          <View style={[styles.featureIcon, { backgroundColor: theme.primary + '10' }]}>
-            <Text style={styles.featureEmoji}></Text>
+          <View style={[styles.featureIcon, { backgroundColor: theme.primary + '15' }]}>
+            <Icon name="web" size={18} color={theme.primary} />
           </View>
-          <View style={[styles.featureIcon, { backgroundColor: theme.secondary + '10' }]}>
-            <Text style={styles.featureEmoji}></Text>
+          <View style={[styles.featureIcon, { backgroundColor: theme.secondary + '15' }]}>
+            <Icon name="download-circle-outline" size={18} color={theme.secondary} />
           </View>
-          <View style={[styles.featureIcon, { backgroundColor: theme.accent + '10' }]}>
-            <Text style={styles.featureEmoji}></Text>
+          <View style={[styles.featureIcon, { backgroundColor: theme.accent + '15' }]}>
+            <Icon name="play-circle-outline" size={18} color={theme.accent} />
           </View>
         </View>
 

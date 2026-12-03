@@ -93,8 +93,8 @@ const LauncherStep = ({ onAccept }: Props) => {
           style={[
             styles.mockCard,
             {
-              backgroundColor: isDarkMode ? '#1E1E28' : '#F6F7F9',
-              borderColor: isDarkMode ? '#2E2E3C' : '#E8EAED',
+              backgroundColor: isDarkMode ? '#131C31' : '#F8FAFC',
+              borderColor: isDarkMode ? '#1E293B' : '#E2E8F0',
             },
           ]}>
           <Text style={[styles.mockCardTitle, { color: theme.text }]}>
@@ -106,8 +106,8 @@ const LauncherStep = ({ onAccept }: Props) => {
             style={[
               styles.selectedOptionBox,
               {
-                backgroundColor: isDarkMode ? '#2C222E' : '#FCECEB',
-                borderColor: isDarkMode ? '#4A3345' : '#F7D6D3',
+                backgroundColor: isDarkMode ? '#0F2942' : '#E0F2FE',
+                borderColor: isDarkMode ? '#0369A1' : '#BAE6FD',
               },
             ]}>
             {/* Custom Purple Radio Button */}
@@ -228,7 +228,7 @@ const styles = StyleSheet.create({
     height: 22,
     borderRadius: 11,
     borderWidth: 2.2,
-    borderColor: '#6352DE',
+    borderColor: '#0284C7',
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -236,7 +236,7 @@ const styles = StyleSheet.create({
     width: 10,
     height: 10,
     borderRadius: 5,
-    backgroundColor: '#6352DE',
+    backgroundColor: '#0284C7',
   },
   appIcon: {
     width: 44,
@@ -285,11 +285,11 @@ const styles = StyleSheet.create({
     width: '100%',
     height: 52,
     borderRadius: 26,
-    backgroundColor: '#359EF7',
+    backgroundColor: '#0284C7',
     alignItems: 'center',
     justifyContent: 'center',
     elevation: 4,
-    shadowColor: '#359EF7',
+    shadowColor: '#0284C7',
     shadowOffset: { width: 0, height: 4 },
     shadowOpacity: 0.35,
     shadowRadius: 8,
@@ -305,7 +305,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 12,
   },
   privacyText: {
-    color: '#359EF7',
+    color: '#0284C7',
     fontSize: 13,
     fontWeight: '600',
   },

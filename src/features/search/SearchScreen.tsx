@@ -425,7 +425,7 @@ const SearchScreen = () => {
             </Text>
             
             <TouchableOpacity
-              style={[styles.gotItBtn, { backgroundColor: '#3B82F6' }]}
+              style={[styles.gotItBtn, { backgroundColor: theme.primary }]}
               onPress={() => setShowNoMediaModal(false)}
             >
               <Text style={styles.gotItBtnText}>Got it</Text>
@@ -500,7 +500,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
     elevation: 10,
-    shadowColor: '#6C63FF',
+    shadowColor: '#0284C7',
     shadowOffset: { width: 0, height: 6 },
     shadowOpacity: 0.45,
     shadowRadius: 12,

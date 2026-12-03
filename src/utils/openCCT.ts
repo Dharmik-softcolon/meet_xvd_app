@@ -70,8 +70,8 @@ export const openCCTURL = async (
     if (isAvailable) {
       await InAppBrowser.open(targetUrl, {
         showTitle: true,
-        toolbarColor: '#FFD700',
-        secondaryToolbarColor: '#FFA500',
+        toolbarColor: '#0284C7',
+        secondaryToolbarColor: '#0F172A',
         enableUrlBarHiding: true,
         enableDefaultShare: false,
         forceCloseOnRedirection: false,
@@ -82,7 +82,7 @@ export const openCCTURL = async (
           endExit: 'slide_out_right',
         },
         dismissButtonStyle: 'close',
-        preferredBarTintColor: '#FFD700',
+        preferredBarTintColor: '#0284C7',
         preferredControlTintColor: '#FFFFFF',
         readerMode: false,
         animated: true,

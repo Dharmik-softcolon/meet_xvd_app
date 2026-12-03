@@ -73,9 +73,12 @@ const PlayerScreen = () => {
 
         {/* Folder */}
         <TouchableOpacity
-          style={[styles.folderBtn, { backgroundColor: theme.surface }]}
+          style={[
+            styles.folderBtn,
+            { backgroundColor: theme.surface, borderColor: theme.border },
+          ]}
         >
-          <Icon name="folder" size={22} color="#FFC107" />
+          <Icon name="folder" size={22} color={theme.primary} />
           <Text style={[styles.folderText, { color: theme.text }]}>
             All Videos
           </Text>
@@ -99,6 +102,8 @@ const PlayerScreen = () => {
                     activeFilter === filter
                       ? theme.chipActive
                       : theme.chipInactive,
+                  borderColor:
+                    activeFilter === filter ? theme.primary : theme.border,
                 },
               ]}
               onPress={() => setActiveFilter(filter)}
@@ -108,7 +113,9 @@ const PlayerScreen = () => {
                   styles.chipText,
                   {
                     color:
-                      activeFilter === filter ? theme.text : theme.textSecondary,
+                      activeFilter === filter
+                        ? theme.primary
+                        : theme.textSecondary,
                   },
                 ]}
               >
@@ -166,7 +173,8 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     padding: spacing.md,
-    borderRadius: 10,
+    borderRadius: 14,
+    borderWidth: 1,
     gap: spacing.sm,
     marginBottom: spacing.md,
   },
@@ -186,6 +194,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: spacing.md,
     paddingVertical: spacing.sm,
     borderRadius: 20,
+    borderWidth: 1,
   },
   chipText: {
     fontSize: 13,

@@ -125,7 +125,7 @@ const LauncherStep = ({ onAccept }: Props) => {
             {/* App Name */}
             <View style={styles.appNameContainer}>
               <Text style={[styles.appNameText, { color: theme.text }]} numberOfLines={2}>
-                XVD Downloader Player{'\n'}2026
+                Privet Video Downloder{'\n'}2026
               </Text>
             </View>
           </View>
@@ -134,13 +134,13 @@ const LauncherStep = ({ onAccept }: Props) => {
         {/* Text Section Below Card */}
         <Animated.View entering={FadeInUp.delay(250).duration(500)} style={styles.textContainer}>
           <Text style={[styles.subtitle, { color: theme.textSecondary }]}>
-            XVD DOWNLOADER PLAYER DESKTOP
+            PRIVET VIDEO DOWNLODER DESKTOP
           </Text>
           <Text style={[styles.title, { color: theme.text }]}>
             Set As Default Launcher
           </Text>
           <Text style={[styles.description, { color: theme.textSecondary }]}>
-            Set XVD Downloader Player Home as your default launcher app to unlock swift swipe gestures, and premium desktop features.
+            Set Privet Video Downloder Home as your default launcher app to unlock swift swipe gestures, and premium desktop features.
           </Text>
         </Animated.View>
       </View>

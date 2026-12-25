@@ -93,7 +93,7 @@ const AboutUsScreen = () => {
               />
             </View>
             <Text style={[styles.appName, { color: theme.text }]}>
-              XVD Downloader Player
+              Privet Video Downloder
             </Text>
             <View
               style={[
@@ -130,7 +130,7 @@ const AboutUsScreen = () => {
               <Text
                 style={[styles.missionDesc, { color: theme.textSecondary }]}
               >
-                We built XVD Downloader Player to give everyone a simple, powerful,
+                We built Privet Video Downloder to give everyone a simple, powerful,
                 and free way to download videos from any website — whether
                 it's a social feed, a streaming page, or a short clip. Browse,
                 download, and enjoy your videos offline, all in one app.
@@ -269,7 +269,7 @@ const AboutUsScreen = () => {
           >
             <Icon name="alert-circle-outline" size={18} color={theme.accent} />
             <Text style={[styles.disclaimerText, { color: theme.accent }]}>
-              XVD Downloader Player is an independent tool. Please respect the
+              Privet Video Downloder is an independent tool. Please respect the
               copyright and terms of service of the websites you download from.
               Only download content you have permission to download.
             </Text>

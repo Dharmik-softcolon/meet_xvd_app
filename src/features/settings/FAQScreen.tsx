@@ -20,8 +20,8 @@ const FAQ_DATA = [
     color: '#6366F1',
     questions: [
       {
-        q: 'What is XVD Downloader Player?',
-        a: 'XVD Downloader Player is a free utility app that helps you download videos directly to your device from various websites, and manage your media.',
+        q: 'What is Privet Video Downloder?',
+        a: 'Privet Video Downloder is a free utility app that helps you download videos directly to your device from various websites, and manage your media.',
       },
       {
         q: 'Is the app free to use?',

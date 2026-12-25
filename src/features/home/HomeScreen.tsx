@@ -203,7 +203,7 @@ const HomeScreen = () => {
         {/* Header */}
         <View style={styles.header}>
           <Text style={[styles.appTitle, { color: theme.text }]}>
-            XVD Downloader Player
+            Privet Video Downloder
           </Text>
           <View style={styles.headerActions}>
             <TouchableOpacity

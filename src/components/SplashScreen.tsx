@@ -74,7 +74,7 @@ const LOADING_MESSAGES = [
   'Initializing...',
   'Loading video engine...',
   'Almost ready...',
-  'Setting up XVD Downloader Player...',
+  'Setting up Privet Video Downloder...',
 ];
 
 // Animated SVG Background Component
@@ -534,8 +534,8 @@ const SplashScreen: React.FC<SplashScreenProps> = ({ onFinish }) => {
         {/* App Title */}
         <Animated.View style={[styles.titleSection, titleStyle]}>
           <Text style={[styles.appName, { color: theme.text }]}>
-            XVD
-            <Text style={{ color: theme.primary }}> Downloader</Text>
+            Privet Video
+            <Text style={{ color: theme.primary }}> Downloder</Text>
           </Text>
         </Animated.View>
 
@@ -626,7 +626,7 @@ const SplashScreen: React.FC<SplashScreenProps> = ({ onFinish }) => {
 
         {/* Copyright */}
         <Text style={[styles.copyright, { color: theme.textMuted + '80' }]}>
-          © 2026 XVD Downloader Player. All rights reserved.
+          © 2026 Privet Video Downloder. All rights reserved.
         </Text>
       </Animated.View>
     </Animated.View>

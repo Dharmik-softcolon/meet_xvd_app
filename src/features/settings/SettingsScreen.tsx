@@ -132,7 +132,7 @@ const SettingsScreen = () => {
             resizeMode="contain"
           />
           <Text style={[styles.logoTitle, { color: theme.text }]}>
-            XVD Downloader Player
+            Privet Video Downloder
           </Text>
           <Text style={[styles.logoSubtitle, { color: theme.textSecondary }]}>
             Settings & Preferences

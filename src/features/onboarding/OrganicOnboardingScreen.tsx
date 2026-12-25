@@ -20,7 +20,7 @@ const { width: SCREEN_WIDTH } = Dimensions.get('window');
 const ONBOARDING_SLIDES = [
   {
     id: '1',
-    title: 'Welcome to XVD',
+    title: 'Welcome to Privet Video Downloder',
     description: 'The fastest and easiest way to download your favorite videos.',
     icon: 'rocket-launch-outline',
   },

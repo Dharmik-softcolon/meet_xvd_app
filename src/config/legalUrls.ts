@@ -1,6 +1,6 @@
 export const LEGAL_URLS = {
   privacyPolicy:
-    'https://vddowanloder.blogspot.com/2026/07/privacy-policy.html',
+    'https://privetvideodownloader.blogspot.com/2026/12/privacy-policy.html',
   termsOfService:
-    'https://vddowanloder.blogspot.com/2026/11/terms-and-conditions.html',
+    'https://privetvideodownloader.blogspot.com/2026/12/terms-and-conditions.html',
 };

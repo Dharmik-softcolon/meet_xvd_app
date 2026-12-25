@@ -1,4 +1,4 @@
-package com.xvddownloaderplayer
+package com.privetvideodownloader.app
 
 import android.content.BroadcastReceiver
 import android.content.Context

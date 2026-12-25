@@ -1,4 +1,4 @@
-package com.xvddownloaderplayer
+package com.privetvideodownloader.app
 
 import android.app.Application
 import com.facebook.react.PackageList
